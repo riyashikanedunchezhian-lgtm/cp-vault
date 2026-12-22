@@ -2,18 +2,11 @@ name: Build, Test & Release
 
 on:
   push:
-<<<<<<< HEAD
     branches: [main, master]
     tags: ['v*']
   pull_request:
     branches: [main, master]
   workflow_dispatch:
-=======
-    branches: [main]
-    tags: ['v*']
-  pull_request:
-    branches: [main]
->>>>>>> e0fb0377bfe411627cffa7c0ad71a258cb66b6aa
 
 permissions:
   contents: write
@@ -25,7 +18,6 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-<<<<<<< HEAD
       - name: Setup Node.js 20
         uses: actions/setup-node@v4
         with:
@@ -38,16 +30,6 @@ jobs:
           else
             npm install
           fi
-=======
-      - name: Setup Node.js 18
-        uses: actions/setup-node@v4
-        with:
-          node-version: '18'
-          cache: npm
-
-      - name: Install dependencies
-        run: npm ci
->>>>>>> e0fb0377bfe411627cffa7c0ad71a258cb66b6aa
 
       - name: TypeScript check
         run: npm run typecheck
@@ -60,15 +42,11 @@ jobs:
 
       - name: Package release ZIPs
         run: |
-<<<<<<< HEAD
           if [[ "${GITHUB_REF}" == refs/tags/v* ]]; then
             VERSION="${GITHUB_REF_NAME}"
           else
             VERSION="v$(node -p "require('./package.json').version")"
           fi
-=======
-          VERSION="${GITHUB_REF_NAME:-v$(node -p "require('./package.json').version")}"
->>>>>>> e0fb0377bfe411627cffa7c0ad71a258cb66b6aa
           mkdir -p release-artifacts
           (cd dist-chrome && zip -r "../release-artifacts/cp-vault-chrome-${VERSION}.zip" .)
           (cd dist-firefox && zip -r "../release-artifacts/cp-vault-firefox-${VERSION}.zip" .)
