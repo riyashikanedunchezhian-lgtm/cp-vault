@@ -1,0 +1,147 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root,
+.dark {
+  --vault-bg: #0B0D12;
+  --vault-sidebar: #10131A;
+  --vault-card: #151923;
+  --vault-card-hover: #1A1F2C;
+  --vault-border: #262B36;
+  --vault-border-subtle: #1D222D;
+  --vault-text: #F1F5F9;
+  --vault-text-muted: #94A3B8;
+  --vault-text-dim: #64748B;
+  --vault-accent: #8B5CF6;
+  --vault-accent-hover: #7C3AED;
+  --vault-accent-soft: rgba(139, 92, 246, 0.14);
+}
+
+.light {
+  --vault-bg: #F6F7FB;
+  --vault-sidebar: #FFFFFF;
+  --vault-card: #FFFFFF;
+  --vault-card-hover: #F1F5F9;
+  --vault-border: #E2E8F0;
+  --vault-border-subtle: #EEF2F7;
+  --vault-text: #0F172A;
+  --vault-text-muted: #475569;
+  --vault-text-dim: #64748B;
+  --vault-accent: #7C3AED;
+  --vault-accent-hover: #6D28D9;
+  --vault-accent-soft: rgba(124, 58, 237, 0.10);
+}
+
+[data-accent='cyan'] {
+  --vault-accent: #06B6D4;
+  --vault-accent-hover: #0891B2;
+  --vault-accent-soft: rgba(6, 182, 212, 0.14);
+}
+
+[data-accent='indigo'] {
+  --vault-accent: #6366F1;
+  --vault-accent-hover: #4F46E5;
+  --vault-accent-soft: rgba(99, 102, 241, 0.14);
+}
+
+[data-accent='emerald'] {
+  --vault-accent: #10B981;
+  --vault-accent-hover: #059669;
+  --vault-accent-soft: rgba(16, 185, 129, 0.14);
+}
+
+[data-accent='rose'] {
+  --vault-accent: #F43F5E;
+  --vault-accent-hover: #E11D48;
+  --vault-accent-soft: rgba(244, 63, 94, 0.14);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--vault-bg);
+  color: var(--vault-text);
+  font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+[data-density='compact'] .density-cell {
+  padding-top: 0.45rem;
+  padding-bottom: 0.45rem;
+}
+
+[data-density='comfortable'] .density-cell {
+  padding-top: 0.8rem;
+  padding-bottom: 0.8rem;
+}
+
+/* Refined scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--vault-border);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--vault-text-dim);
+}
+
+@layer components {
+  .vault-card {
+    @apply bg-vault-card border border-vault-border rounded-xl;
+  }
+
+  .vault-btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg px-3.5 py-2 text-sm font-medium text-white transition-all duration-150 disabled:opacity-50 disabled:cursor-not-allowed;
+    background-color: var(--vault-accent);
+  }
+  .vault-btn-primary:hover:not(:disabled) {
+    background-color: var(--vault-accent-hover);
+  }
+
+  .vault-btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg px-3.5 py-2 text-sm font-medium bg-vault-card border border-vault-border text-vault-text hover:bg-vault-cardHover transition-colors duration-150 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .vault-btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg px-2.5 py-1.5 text-sm font-medium text-vault-textMuted hover:text-vault-text hover:bg-vault-cardHover transition-colors duration-150;
+  }
+
+  .vault-input {
+    @apply w-full rounded-lg bg-vault-bg border border-vault-border px-3 py-2 text-sm text-vault-text placeholder:text-vault-textDim focus:outline-none focus:ring-2 transition-shadow;
+    --tw-ring-color: var(--vault-accent-soft);
+  }
+  .vault-input:focus {
+    border-color: var(--vault-accent);
+  }
+
+  .vault-badge {
+    @apply inline-flex items-center gap-1 rounded-md px-2 py-0.5 text-xs font-medium border border-transparent;
+  }
+
+  .kbd {
+    @apply inline-flex items-center justify-center rounded border border-vault-border bg-vault-bg px-1.5 py-0.5 font-mono text-[10px] font-medium text-vault-textMuted;
+  }
+}
+
+/* Lightweight syntax highlighting */
+.code-kw { color: #C084FC; font-weight: 500; }
+.code-str { color: #67E8F9; }
+.code-num { color: #FBBF24; }
+.code-cmt { color: #64748B; font-style: italic; }
+.code-type { color: #818CF8; }

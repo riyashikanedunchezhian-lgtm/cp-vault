@@ -1,0 +1,57 @@
+name: Build, Test & Release
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 18
+        uses: actions/setup-node@v4
+        with:
+          node-version: '18'
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: TypeScript check
+        run: npm run typecheck
+
+      - name: Run unit tests
+        run: npm test
+
+      - name: Build Chrome & Firefox extensions
+        run: npm run build
+
+      - name: Package release ZIPs
+        run: |
+          VERSION="${GITHUB_REF_NAME:-v$(node -p "require('./package.json').version")}"
+          mkdir -p release-artifacts
+          (cd dist-chrome && zip -r "../release-artifacts/cp-vault-chrome-${VERSION}.zip" .)
+          (cd dist-firefox && zip -r "../release-artifacts/cp-vault-firefox-${VERSION}.zip" .)
+          ls -lh release-artifacts/
+
+      - name: Upload build artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: cp-vault-builds
+          path: release-artifacts/*.zip
+
+      - name: Publish GitHub Release
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: release-artifacts/*.zip
+          generate_release_notes: true

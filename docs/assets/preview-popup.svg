@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 420" width="380" height="420" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif">
+  <rect width="380" height="420" rx="16" fill="#0B0D12" stroke="#262B36" stroke-width="2"/>
+  <!-- Header -->
+  <rect x="20" y="20" width="28" height="28" rx="8" fill="#10131A" stroke="#8B5CF6" stroke-width="1.5"/>
+  <path d="M30 28L25 34L30 40" stroke="#8B5CF6" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M38 28L43 34L38 40" stroke="#22D3EE" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <text x="58" y="33" fill="#F1F5F9" font-size="14" font-weight="600">CP Vault</text>
+  <text x="58" y="46" fill="#64748B" font-size="10">Quick Action Panel</text>
+  <rect x="272" y="21" width="88" height="26" rx="7" fill="#8B5CF6"/>
+  <text x="316" y="38" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="500">Dashboard</text>
+  <line x1="20" y1="62" x2="360" y2="62" stroke="#262B36"/>
+  <!-- Mini Stats -->
+  <rect x="20" y="78" width="106" height="54" rx="10" fill="#151923" stroke="#262B36"/>
+  <text x="73" y="102" text-anchor="middle" fill="#F1F5F9" font-size="16" font-weight="700" font-family="monospace">128</text>
+  <text x="73" y="120" text-anchor="middle" fill="#64748B" font-size="10">Saved</text>
+  <rect x="137" y="78" width="106" height="54" rx="10" fill="#151923" stroke="#262B36"/>
+  <text x="190" y="102" text-anchor="middle" fill="#34D399" font-size="16" font-weight="700" font-family="monospace">88</text>
+  <text x="190" y="120" text-anchor="middle" fill="#64748B" font-size="10">Solved</text>
+  <rect x="254" y="78" width="106" height="54" rx="10" fill="#151923" stroke="#262B36"/>
+  <text x="307" y="102" text-anchor="middle" fill="#22D3EE" font-size="16" font-weight="700" font-family="monospace">4</text>
+  <text x="307" y="120" text-anchor="middle" fill="#64748B" font-size="10">Due Rev</text>
+  <!-- Active Tab Card -->
+  <rect x="20" y="148" width="340" height="202" rx="12" fill="#151923" stroke="#262B36"/>
+  <rect x="36" y="164" width="28" height="18" rx="5" fill="#38BDF8" fill-opacity="0.18"/>
+  <text x="50" y="177" text-anchor="middle" fill="#38BDF8" font-size="10" font-family="monospace" font-weight="600">CF</text>
+  <rect x="72" y="164" width="44" height="18" rx="5" fill="#22D3EE" fill-opacity="0.18"/>
+  <text x="94" y="177" text-anchor="middle" fill="#22D3EE" font-size="10" font-weight="500">1400</text>
+  <text x="344" y="177" text-anchor="end" fill="#64748B" font-size="10" font-family="monospace">1900B</text>
+  <text x="36" y="206" fill="#F1F5F9" font-size="13" font-weight="600">Laura and Operations</text>
+  <rect x="36" y="220" width="308" height="32" rx="8" fill="#10B981" fill-opacity="0.16" stroke="#10B981" stroke-opacity="0.35"/>
+  <text x="190" y="240" text-anchor="middle" fill="#34D399" font-size="11.5" font-weight="500">✓ Bookmarked in Vault</text>
+  <rect x="36" y="264" width="308" height="44" rx="8" fill="#0B0D12" stroke="#262B36"/>
+  <text x="48" y="284" fill="#64748B" font-size="11">Quick intuition or observation...</text>
+  <rect x="36" y="316" width="308" height="24" rx="7" fill="#1A1F2C" stroke="#262B36"/>
+  <text x="190" y="332" text-anchor="middle" fill="#F1F5F9" font-size="10.5">+ Save Quick Note</text>
+  <!-- Footer Actions -->
+  <rect x="20" y="366" width="164" height="34" rx="9" fill="#151923" stroke="#262B36"/>
+  <text x="102" y="387" text-anchor="middle" fill="#22D3EE" font-size="11.5" font-weight="500">Random Unsolved</text>
+  <rect x="196" y="366" width="164" height="34" rx="9" fill="#151923" stroke="#262B36"/>
+  <text x="278" y="387" text-anchor="middle" fill="#C084FC" font-size="11.5" font-weight="500">Review Queue</text>
+</svg>
