@@ -2,11 +2,7 @@ name: Deploy GitHub Pages
 
 on:
   push:
-<<<<<<< HEAD
     branches: [main, master]
-=======
-    branches: [main]
->>>>>>> e0fb0377bfe411627cffa7c0ad71a258cb66b6aa
     paths:
       - 'docs/**'
       - '.github/workflows/pages.yml'
