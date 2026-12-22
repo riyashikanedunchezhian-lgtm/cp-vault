@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CP Vault — Competitive Programming Workspace</title>
+    <meta name="description" content="Local-first Chrome and Firefox extension workspace for LeetCode and Codeforces. Master Problems. Track Progress. Think Better." />
+    <link rel="stylesheet" href="./site.css" />
+  </head>
+  <body>
+    <header class="nav">
+      <div class="container nav-inner">
+        <a href="#top" class="brand">
+          <svg width="26" height="26" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="36" height="36" rx="9" fill="#0B0D12" />
+            <rect x="0.75" y="0.75" width="34.5" height="34.5" rx="8.25" stroke="#8B5CF6" stroke-width="1.5" />
+            <path d="M13.5 11.5L7.5 18L13.5 24.5" stroke="#8B5CF6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M22.5 11.5L28.5 18L22.5 24.5" stroke="#22D3EE" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          CP Vault
+        </a>
+        <nav class="nav-links">
+          <a href="#features">Features</a>
+          <a href="#screenshots">Screenshots</a>
+          <a href="#download">Download</a>
+          <a href="#install">Install</a>
+          <a href="#changelog">Changelog</a>
+          <a href="#faq">FAQ</a>
+          <a href="#privacy">Privacy</a>
+        </nav>
+        <div class="nav-actions">
+          <a class="btn btn-secondary btn-sm" data-repo-link href="#download">GitHub</a>
+          <a class="btn btn-primary btn-sm" href="#download">Download</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- Hero -->
+      <section class="hero" style="border-top:none;">
+        <div class="container">
+          <div class="pill">Local-First · Manifest V3 · Chrome &amp; Firefox · MIT License</div>
+          <h1>Master Problems. Track Progress. <span>Think Better.</span></h1>
+          <p class="lead">
+            CP Vault transforms LeetCode and Codeforces bookmarking into a fast, private competitive programming
+            workspace—complete with structured notes, syntax-highlighted solutions, spaced repetition, study planning,
+            virtual contests, and honest analytics.
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" data-download-chrome href="#download">Download for Chrome (v1.0.0)</a>
+            <a class="btn btn-secondary" data-download-firefox href="#download">Download for Firefox (v1.0.0)</a>
+            <a class="btn btn-secondary" data-repo-link href="#download">View on GitHub</a>
+          </div>
+          <div class="hero-meta">No accounts · No paid APIs · Zero telemetry · Runs 100% in your browser</div>
+
+          <div class="hero-preview">
+            <img src="./assets/preview-dashboard.svg" alt="CP Vault Overview Dashboard Preview" />
+          </div>
+        </div>
+      </section>
+
+      <!-- Features -->
+      <section id="features">
+        <div class="container">
+          <div class="sec-head">
+            <div class="sec-kicker">Features</div>
+            <h2>Built for serious problem solvers</h2>
+            <p>Everything you need to understand not just how many problems you solve, but what you retain and where to improve next.</p>
+          </div>
+          <div class="grid-3">
+            <div class="card">
+              <span class="card-tag">01 / CAPTURE</span>
+              <h3>LeetCode &amp; Codeforces Detection</h3>
+              <p>Unobtrusive Shadow-DOM floating pill detects title, difficulty, rating, tags, and contest metadata with one-click bookmarking and quick intuition notes.</p>
+            </div>
+            <div class="card">
+              <span class="card-tag">02 / KNOWLEDGE</span>
+              <h3>Problem Knowledge Workspace</h3>
+              <p>Autosaved structured notes for intuition, brute-force vs optimized approaches, edge cases, mistakes, and multi-language code snippets (C++, Python, Java, JS).</p>
+            </div>
+            <div class="card">
+              <span class="card-tag">03 / RECALL</span>
+              <h3>Spaced Repetition Engine</h3>
+              <p>Timezone-safe 1, 3, 7, 14, and 30-day review intervals with 4 recall ratings, overdue queues, a 3-week calendar, and topic-wise retention stats.</p>
+            </div>
+            <div class="card">
+              <span class="card-tag">04 / PLAN</span>
+              <h3>Study Planner &amp; Goals</h3>
+              <p>Daily, weekly, and monthly goals with a 7-day drag-and-drop task board, missed-task rescheduling, custom study plans, and daily reflection notes.</p>
+            </div>
+            <div class="card">
+              <span class="card-tag">05 / COMPETE</span>
+              <h3>Contest Arena &amp; Virtual Mode</h3>
+              <p>Discover upcoming public Codeforces contests, log manual rating history, write post-contest analysis, and simulate timed virtual contests from saved problems.</p>
+            </div>
+            <div class="card">
+              <span class="card-tag">06 / INSIGHTS</span>
+              <h3>Honest Analytics &amp; Backups</h3>
+              <p>Real-data Recharts analytics with date filters, transparent topic mastery scoring, JSON/CSV/Markdown exports, and optional AES-GCM-256 encrypted backups.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Screenshots -->
+      <section id="screenshots">
+        <div class="container">
+          <div class="sec-head">
+            <div class="sec-kicker">Interface Preview</div>
+            <h2>Calm, focused developer design</h2>
+            <p>Dark theme default inspired by Linear and Raycast, plus Light/System modes, 5 accent colors, and compact/comfortable density.</p>
+          </div>
+          <div class="shots-grid">
+            <div class="shot">
+              <figure>
+                <img src="./assets/preview-workspace.svg" alt="CP Vault Problem Knowledge Workspace Preview" />
+                <figcaption>Problem Knowledge Workspace — autosaved intuition notes paired with syntax-highlighted solutions and complexity records.</figcaption>
+              </figure>
+            </div>
+            <div class="shot">
+              <figure>
+                <img src="./assets/preview-popup.svg" alt="CP Vault Compact Browser Popup Preview" />
+                <figcaption>Compact Quick-Action Popup — instant bookmark toggle, quick intuition note, and random unsolved picker.</figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Downloads -->
+      <section id="download">
+        <div class="container">
+          <div class="sec-head">
+            <div class="sec-kicker">Download</div>
+            <h2>Free Chrome &amp; Firefox Builds</h2>
+            <p>Distributed directly via GitHub Releases. Automated CI builds and tests every release tag.</p>
+          </div>
+          <div class="grid-2">
+            <div class="card">
+              <h3>Chrome / Edge / Brave / Arc</h3>
+              <p>Manifest V3 build with service worker (`dist-chrome/`). Recommended for Chromium browsers.</p>
+              <div style="margin-top:16px;">
+                <a class="btn btn-primary" data-download-chrome href="#download">cp-vault-chrome-v1.0.0.zip</a>
+              </div>
+            </div>
+            <div class="card">
+              <h3>Firefox (109+)</h3>
+              <p>WebExtensions Manifest V3 build with Gecko background scripts (`dist-firefox/`).</p>
+              <div style="margin-top:16px;">
+                <a class="btn btn-secondary" data-download-firefox href="#download">cp-vault-firefox-v1.0.0.zip</a>
+              </div>
+            </div>
+          </div>
+          <div id="config-notice" class="notice">
+            <strong>Pre-release template mode:</strong> No GitHub repository or release URL is hardcoded yet. After creating your GitHub repository and pushing tag <code class="inline">v1.0.0</code>, update <code class="inline">docs/config.js</code> with your <code class="inline">repoOwner</code> and <code class="inline">repoName</code> to activate live download links.
+          </div>
+        </div>
+      </section>
+
+      <!-- Install -->
+      <section id="install">
+        <div class="container">
+          <div class="sec-head">
+            <div class="sec-kicker">Installation</div>
+            <h2>Browser-specific setup</h2>
+          </div>
+          <div class="tabs">
+            <button type="button" class="tab-btn active" data-tab="tab-chrome">Chrome / Chromium</button>
+            <button type="button" class="tab-btn" data-tab="tab-firefox">Firefox</button>
+            <button type="button" class="tab-btn" data-tab="tab-source">Build from Source</button>
+          </div>
+          <div id="tab-chrome" class="tab-panel active card">
+            <ol class="steps">
+              <li>Download and extract <code class="inline">cp-vault-chrome-v1.0.0.zip</code>.</li>
+              <li>Open <code class="inline">chrome://extensions</code> (or <code class="inline">edge://extensions</code> / <code class="inline">brave://extensions</code>).</li>
+              <li>Enable <strong>Developer mode</strong> in the top-right corner.</li>
+              <li>Click <strong>Load unpacked</strong> and select the extracted folder containing <code class="inline">manifest.json</code>.</li>
+              <li>Pin <strong>CP Vault</strong> to your toolbar and press <code class="inline">Ctrl+Shift+V</code> (or <code class="inline">⌘+Shift+V</code>) to open the dashboard.</li>
+            </ol>
+          </div>
+          <div id="tab-firefox" class="tab-panel card">
+            <ol class="steps">
+              <li>Download and extract <code class="inline">cp-vault-firefox-v1.0.0.zip</code>.</li>
+              <li>Open <code class="inline">about:debugging#/runtime/this-firefox</code>.</li>
+              <li>Click <strong>Load Temporary Add-on…</strong>.</li>
+              <li>Select <code class="inline">manifest.json</code> inside the extracted folder.</li>
+              <li>For permanent installs, sign the packaged ZIP via Mozilla Add-ons (free developer account) or run Firefox Developer Edition.</li>
+            </ol>
+          </div>
+          <div id="tab-source" class="tab-panel card">
+            <ol class="steps">
+              <li>Clone the repository and run <code class="inline">npm install</code>.</li>
+              <li>Verify types and tests with <code class="inline">npm run typecheck &amp;&amp; npm test</code>.</li>
+              <li>Build both browser packages with <code class="inline">npm run build</code>.</li>
+              <li>Load <code class="inline">dist-chrome/</code> in Chrome or <code class="inline">dist-firefox/</code> in Firefox.</li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <!-- Changelog -->
+      <section id="changelog">
+        <div class="container">
+          <div class="sec-head">
+            <div class="sec-kicker">Changelog</div>
+            <h2>Version 1.0.0 — Initial Release</h2>
+          </div>
+          <div class="card">
+            <ul class="changelog-list">
+              <li>Chrome &amp; Firefox Manifest V3 distribution builds with GitHub Actions CI &amp; Release packaging.</li>
+              <li>Shadow-DOM floating bookmark pill &amp; quick-note drawer for LeetCode and Codeforces.</li>
+              <li>Smart problem manager with nested collections, table/grid views, bulk operations, and duplicate detection.</li>
+              <li>Autosaved Problem Knowledge Workspace with C++, Python, Java, and JavaScript syntax highlighting.</li>
+              <li>Timezone-safe Spaced Repetition Engine, 31 built-in topics, Study Planner, Contest Arena, Virtual Contest Mode, Practice Mode, Focus Mode, and Command Palette (<code class="inline">Ctrl/⌘+K</code>).</li>
+              <li>JSON/CSV/Markdown exports, validation on import, and optional WebCrypto AES-GCM-256 encrypted backups.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section id="faq">
+        <div class="container">
+          <div class="sec-head">
+            <div class="sec-kicker">FAQ</div>
+            <h2>Common questions</h2>
+          </div>
+          <div class="faq-list">
+            <details class="faq" open>
+              <summary>Does CP Vault require an account or paid API key?</summary>
+              <p>No. Everything runs locally in your browser using IndexedDB and Chrome/WebExtensions Storage. There is no required account, server, or subscription.</p>
+            </details>
+            <details class="faq">
+              <summary>Where is my data stored and how do I back it up?</summary>
+              <p>All problems, notes, code snippets, and history stay in your local IndexedDB database. Open <strong>Data &amp; Backups</strong> to export JSON, CSV, or passphrase-protected AES-GCM-256 encrypted backups anytime.</p>
+            </details>
+            <details class="faq">
+              <summary>Does CP Vault auto-submit solutions or bypass platform security?</summary>
+              <p>Never. It does not automate submissions, access authenticated private data, or bypass CAPTCHAs/rate limits.</p>
+            </details>
+            <details class="faq">
+              <summary>Why are my analytics charts empty at first?</summary>
+              <p>CP Vault never displays fake or placeholder statistics. As soon as you bookmark, solve, revise, or log focus sessions, your charts update in real time.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- Privacy -->
+      <section id="privacy">
+        <div class="container">
+          <div class="sec-head">
+            <div class="sec-kicker">Privacy Policy</div>
+            <h2>Your data belongs solely to you</h2>
+          </div>
+          <div class="card">
+            <p style="color:var(--muted);font-size:14px;">
+              CP Vault collects <strong>zero personal data</strong>, embeds <strong>no analytics trackers</strong>, and shows <strong>no advertisements</strong>.
+              The only optional external request is a user-triggered read-only call to the official public Codeforces contest list API
+              (<code class="inline">codeforces.com/api/contest.list?gym=false</code>) when you click <em>Discover CF Contests</em>.
+              No credentials, cookies, or personal information are ever transmitted.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-inner">
+        <span>CP Vault v1.0.0 — MIT Licensed · Local-First Competitive Programming Workspace</span>
+        <div style="display:flex;gap:18px;">
+          <a data-repo-link href="#download">GitHub Repository</a>
+          <a href="#privacy">Privacy</a>
+          <a href="#install">Install Guide</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./config.js"></script>
+    <script src="./site.js"></script>
+  </body>
+</html>

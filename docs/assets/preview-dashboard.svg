@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif">
+  <rect width="960" height="540" rx="16" fill="#0B0D12" stroke="#262B36" stroke-width="2"/>
+  <!-- Sidebar -->
+  <rect x="0" y="0" width="190" height="540" rx="16" fill="#10131A"/>
+  <rect x="174" y="0" width="16" height="540" fill="#10131A"/>
+  <line x1="190" y1="0" x2="190" y2="540" stroke="#262B36"/>
+  <!-- Logo -->
+  <rect x="20" y="18" width="26" height="26" rx="7" fill="#0B0D12" stroke="#8B5CF6" stroke-width="1.5"/>
+  <path d="M29 25L24 31L29 37" stroke="#8B5CF6" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M37 25L42 31L37 37" stroke="#22D3EE" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="56" y="32" fill="#F1F5F9" font-size="13" font-weight="600">CP Vault</text>
+  <text x="56" y="45" fill="#64748B" font-size="9">Local-First Workspace</text>
+  <!-- Nav items -->
+  <rect x="14" y="70" width="162" height="30" rx="8" fill="#8B5CF6" fill-opacity="0.16"/>
+  <text x="36" y="89" fill="#F1F5F9" font-size="11.5" font-weight="500">Overview</text>
+  <text x="36" y="123" fill="#94A3B8" font-size="11.5">My Problems</text>
+  <text x="36" y="153" fill="#94A3B8" font-size="11.5">Collections</text>
+  <text x="36" y="183" fill="#94A3B8" font-size="11.5">Knowledge Vault</text>
+  <text x="36" y="213" fill="#94A3B8" font-size="11.5">Revision Queue</text>
+  <rect x="148" y="201" width="22" height="16" rx="8" fill="#F43F5E" fill-opacity="0.22"/>
+  <text x="159" y="212" text-anchor="middle" fill="#FB7185" font-size="9" font-weight="600">4</text>
+  <text x="36" y="243" fill="#94A3B8" font-size="11.5">Study Planner</text>
+  <text x="36" y="273" fill="#94A3B8" font-size="11.5">Contest Arena</text>
+  <text x="36" y="303" fill="#94A3B8" font-size="11.5">Topic Mastery</text>
+  <text x="36" y="333" fill="#94A3B8" font-size="11.5">Analytics</text>
+  <text x="36" y="363" fill="#94A3B8" font-size="11.5">Settings</text>
+  <!-- Bottom Sidebar Status -->
+  <line x1="0" y1="478" x2="190" y2="478" stroke="#262B36"/>
+  <circle cx="24" cy="500" r="3.5" fill="#10B981"/>
+  <text x="34" y="503" fill="#94A3B8" font-size="10">Local Storage</text>
+  <text x="172" y="503" text-anchor="end" fill="#64748B" font-size="10" font-family="monospace">IndexedDB</text>
+  <text x="20" y="523" fill="#64748B" font-size="10">v1.0.0 · Dark</text>
+  <!-- Top Header -->
+  <line x1="190" y1="54" x2="960" y2="54" stroke="#262B36"/>
+  <text x="218" y="32" fill="#64748B" font-size="12">CP Vault /</text>
+  <text x="278" y="32" fill="#F1F5F9" font-size="12" font-weight="500">Overview</text>
+  <rect x="615" y="15" width="180" height="26" rx="7" fill="#0B0D12" stroke="#262B36"/>
+  <text x="630" y="32" fill="#64748B" font-size="11">Search vault...</text>
+  <rect x="763" y="20" width="24" height="16" rx="4" fill="#151923" stroke="#262B36"/>
+  <text x="775" y="31" text-anchor="middle" fill="#94A3B8" font-size="8.5" font-family="monospace">⌘K</text>
+  <rect x="812" y="15" width="90" height="26" rx="7" fill="#8B5CF6"/>
+  <text x="857" y="32" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="500">+ Quick Add</text>
+  <!-- Page Heading -->
+  <text x="218" y="92" fill="#F1F5F9" font-size="18" font-weight="600">Workspace Overview</text>
+  <text x="218" y="110" fill="#94A3B8" font-size="11">Master Problems. Track Progress. Think Better. (Preview mockup)</text>
+  <!-- KPI Cards -->
+  <g>
+    <rect x="218" y="128" width="172" height="76" rx="12" fill="#151923" stroke="#262B36"/>
+    <text x="234" y="150" fill="#94A3B8" font-size="10.5">Total Problems</text>
+    <text x="234" y="179" fill="#F1F5F9" font-size="22" font-weight="700">128</text>
+    <text x="234" y="195" fill="#64748B" font-size="9.5">24 todo · 16 attempted</text>
+    <rect x="404" y="128" width="172" height="76" rx="12" fill="#151923" stroke="#262B36"/>
+    <text x="420" y="150" fill="#94A3B8" font-size="10.5">Solved</text>
+    <text x="420" y="179" fill="#F1F5F9" font-size="22" font-weight="700">88</text>
+    <text x="420" y="195" fill="#34D399" font-size="9.5">69% completion</text>
+    <rect x="590" y="128" width="172" height="76" rx="12" fill="#151923" stroke="#262B36"/>
+    <text x="606" y="150" fill="#94A3B8" font-size="10.5">Revisions Due</text>
+    <text x="606" y="179" fill="#F1F5F9" font-size="22" font-weight="700">4</text>
+    <text x="606" y="195" fill="#22D3EE" font-size="9.5">1 overdue · 3 today</text>
+    <rect x="776" y="128" width="156" height="76" rx="12" fill="#151923" stroke="#262B36"/>
+    <text x="792" y="150" fill="#94A3B8" font-size="10.5">Active Streak</text>
+    <text x="792" y="179" fill="#F1F5F9" font-size="22" font-weight="700">11d</text>
+    <text x="792" y="195" fill="#FBBF24" font-size="9.5">Best: 21d · 1h 15m today</text>
+  </g>
+  <!-- Activity Chart Card -->
+  <rect x="218" y="220" width="465" height="292" rx="12" fill="#151923" stroke="#262B36"/>
+  <text x="238" y="246" fill="#F1F5F9" font-size="13" font-weight="600">14-Day Activity</text>
+  <text x="238" y="262" fill="#64748B" font-size="10">Problems solved and revisions completed</text>
+  <line x1="238" y1="315" x2="663" y2="315" stroke="#262B36" stroke-dasharray="3 3"/>
+  <line x1="238" y1="370" x2="663" y2="370" stroke="#262B36" stroke-dasharray="3 3"/>
+  <line x1="238" y1="425" x2="663" y2="425" stroke="#262B36" stroke-dasharray="3 3"/>
+  <line x1="238" y1="480" x2="663" y2="480" stroke="#262B36"/>
+  <!-- Area Path Violet -->
+  <path d="M238 440 L275 410 L312 428 L349 360 L386 382 L423 328 L460 355 L497 308 L534 340 L571 295 L608 320 L663 292 L663 480 L238 480 Z" fill="#8B5CF6" fill-opacity="0.18"/>
+  <path d="M238 440 L275 410 L312 428 L349 360 L386 382 L423 328 L460 355 L497 308 L534 340 L571 295 L608 320 L663 292" fill="none" stroke="#8B5CF6" stroke-width="2.5"/>
+  <!-- Area Path Cyan -->
+  <path d="M238 462 L275 450 L312 440 L349 415 L386 430 L423 395 L460 410 L497 378 L534 395 L571 368 L608 380 L663 356" fill="none" stroke="#22D3EE" stroke-width="2"/>
+  <!-- Right Daily Goals Card -->
+  <rect x="698" y="220" width="234" height="292" rx="12" fill="#151923" stroke="#262B36"/>
+  <text x="716" y="246" fill="#F1F5F9" font-size="13" font-weight="600">Today's Goals</text>
+  <text x="716" y="280" fill="#94A3B8" font-size="11">Problems Solved</text>
+  <text x="914" y="280" text-anchor="end" fill="#F1F5F9" font-size="11" font-family="monospace">2 / 3</text>
+  <rect x="716" y="290" width="198" height="8" rx="4" fill="#0B0D12"/>
+  <rect x="716" y="290" width="132" height="8" rx="4" fill="#8B5CF6"/>
+  <text x="716" y="328" fill="#94A3B8" font-size="11">Focus Time</text>
+  <text x="914" y="328" text-anchor="end" fill="#F1F5F9" font-size="11" font-family="monospace">75m / 90m</text>
+  <rect x="716" y="338" width="198" height="8" rx="4" fill="#0B0D12"/>
+  <rect x="716" y="338" width="165" height="8" rx="4" fill="#22D3EE"/>
+  <text x="716" y="378" fill="#94A3B8" font-size="11">Revision Queue</text>
+  <rect x="716" y="390" width="198" height="32" rx="8" fill="#0B0D12" stroke="#262B36"/>
+  <text x="728" y="410" fill="#F1F5F9" font-size="10.5">LRU Cache</text>
+  <text x="904" y="410" text-anchor="end" fill="#FB7185" font-size="9.5">Overdue</text>
+  <rect x="716" y="430" width="198" height="32" rx="8" fill="#0B0D12" stroke="#262B36"/>
+  <text x="728" y="450" fill="#F1F5F9" font-size="10.5">1900A · Cover in Water</text>
+  <text x="904" y="450" text-anchor="end" fill="#22D3EE" font-size="9.5">Today</text>
+</svg>

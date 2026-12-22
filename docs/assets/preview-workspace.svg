@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif">
+  <rect width="960" height="540" rx="16" fill="#0B0D12" stroke="#262B36" stroke-width="2"/>
+  <!-- Top Header -->
+  <text x="36" y="44" fill="#94A3B8" font-size="11">← Back to Problems</text>
+  <rect x="36" y="62" width="30" height="20" rx="5" fill="#F59E0B" fill-opacity="0.18"/>
+  <text x="51" y="76" text-anchor="middle" fill="#F59E0B" font-size="10" font-family="monospace" font-weight="600">LC</text>
+  <text x="76" y="78" fill="#F1F5F9" font-size="20" font-weight="700">Course Schedule II</text>
+  <rect x="275" y="61" width="60" height="22" rx="6" fill="#F59E0B" fill-opacity="0.18"/>
+  <text x="305" y="76" text-anchor="middle" fill="#FBBF24" font-size="11" font-weight="500">Medium</text>
+  <text x="36" y="102" fill="#34D399" font-size="11">● All changes saved locally</text>
+  <!-- Metadata Bar -->
+  <rect x="36" y="122" width="888" height="58" rx="12" fill="#151923" stroke="#262B36"/>
+  <text x="56" y="145" fill="#64748B" font-size="10">Status</text>
+  <text x="56" y="164" fill="#34D399" font-size="12" font-weight="500">Solved</text>
+  <text x="200" y="145" fill="#64748B" font-size="10">Priority</text>
+  <text x="200" y="164" fill="#FBBF24" font-size="12" font-weight="500">High</text>
+  <text x="350" y="145" fill="#64748B" font-size="10">Confidence</text>
+  <rect x="350" y="151" width="20" height="18" rx="4" fill="#8B5CF6"/>
+  <rect x="374" y="151" width="20" height="18" rx="4" fill="#8B5CF6"/>
+  <rect x="398" y="151" width="20" height="18" rx="4" fill="#8B5CF6"/>
+  <rect x="422" y="151" width="20" height="18" rx="4" fill="#8B5CF6"/>
+  <rect x="446" y="151" width="20" height="18" rx="4" fill="#0B0D12" stroke="#262B36"/>
+  <text x="560" y="145" fill="#64748B" font-size="10">Complexity</text>
+  <text x="560" y="164" fill="#22D3EE" font-size="12" font-family="monospace">T: O(V + E) · S: O(V + E)</text>
+  <!-- Tabs -->
+  <text x="36" y="210" fill="#F1F5F9" font-size="12" font-weight="600">Knowledge Notes</text>
+  <line x1="36" y1="220" x2="142" y2="220" stroke="#8B5CF6" stroke-width="2"/>
+  <text x="172" y="210" fill="#94A3B8" font-size="12">Solutions (2)</text>
+  <text x="278" y="210" fill="#94A3B8" font-size="12">Tags, Collections &amp; Links</text>
+  <line x1="36" y1="221" x2="924" y2="221" stroke="#262B36"/>
+  <!-- Left Notes Card -->
+  <rect x="36" y="238" width="434" height="130" rx="12" fill="#151923" stroke="#262B36"/>
+  <text x="56" y="264" fill="#F1F5F9" font-size="12" font-weight="600">Problem Intuition</text>
+  <text x="56" y="288" fill="#94A3B8" font-size="11.5">Model prerequisites as a directed graph edge b → a.</text>
+  <text x="56" y="308" fill="#94A3B8" font-size="11.5">Run Kahn's algorithm using indegree counts and a queue.</text>
+  <text x="56" y="328" fill="#94A3B8" font-size="11.5">If output length &lt; numCourses, a cycle exists.</text>
+  <rect x="36" y="384" width="434" height="120" rx="12" fill="#151923" stroke="#262B36"/>
+  <text x="56" y="410" fill="#F1F5F9" font-size="12" font-weight="600">Edge Cases &amp; Mistakes</text>
+  <text x="56" y="434" fill="#94A3B8" font-size="11.5">• Disconnected components with 0 prerequisites</text>
+  <text x="56" y="454" fill="#94A3B8" font-size="11.5">• Duplicate edges in input list</text>
+  <text x="56" y="474" fill="#94A3B8" font-size="11.5">• Cycle detection via count comparison</text>
+  <!-- Right Code Solution Card -->
+  <rect x="490" y="238" width="434" height="266" rx="12" fill="#151923" stroke="#262B36"/>
+  <rect x="490" y="238" width="434" height="38" rx="12" fill="#10131A"/>
+  <text x="510" y="262" fill="#F1F5F9" font-size="11.5" font-weight="600">Kahn's BFS Solution</text>
+  <rect x="642" y="248" width="36" height="18" rx="4" fill="#8B5CF6" fill-opacity="0.2"/>
+  <text x="660" y="260" text-anchor="middle" fill="#C084FC" font-size="9.5" font-family="monospace">CPP</text>
+  <text x="510" y="302" fill="#64748B" font-size="11" font-family="monospace">// Build adjacency list &amp; indegree</text>
+  <text x="510" y="324" fill="#C084FC" font-size="11" font-family="monospace">vector&lt;int&gt; <tspan fill="#F1F5F9">order, indeg(n, </tspan><tspan fill="#FBBF24">0</tspan><tspan fill="#F1F5F9">);</tspan></text>
+  <text x="510" y="346" fill="#C084FC" font-size="11" font-family="monospace">queue&lt;int&gt; <tspan fill="#F1F5F9">q;</tspan></text>
+  <text x="510" y="368" fill="#C084FC" font-size="11" font-family="monospace">for <tspan fill="#F1F5F9">(</tspan><tspan fill="#C084FC">int</tspan><tspan fill="#F1F5F9"> i = </tspan><tspan fill="#FBBF24">0</tspan><tspan fill="#F1F5F9">; i &lt; n; ++i)</tspan></text>
+  <text x="524" y="390" fill="#C084FC" font-size="11" font-family="monospace">if <tspan fill="#F1F5F9">(indeg[i] == </tspan><tspan fill="#FBBF24">0</tspan><tspan fill="#F1F5F9">) q.push(i);</tspan></text>
+  <text x="510" y="420" fill="#C084FC" font-size="11" font-family="monospace">while <tspan fill="#F1F5F9">(!q.empty()) {</tspan></text>
+  <text x="524" y="442" fill="#C084FC" font-size="11" font-family="monospace">int <tspan fill="#F1F5F9">u = q.front(); q.pop();</tspan></text>
+  <text x="524" y="464" fill="#F1F5F9" font-size="11" font-family="monospace">order.push_back(u);</text>
+  <text x="510" y="486" fill="#F1F5F9" font-size="11" font-family="monospace">}</text>
+</svg>
